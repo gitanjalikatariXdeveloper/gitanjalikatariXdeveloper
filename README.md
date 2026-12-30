@@ -22,29 +22,6 @@ I'm a passionate Computer Science student interested in software development, we
   <img src="https://skillicons.dev/icons?i=html,css,js,java,python,mysql,git,github,vscode" />
 </p>
 
-
----
-
-## 🎓 Education
-
-**Bachelor of Computer Science (BCS)**
-
-Loknete Ramdas Patil Dhumal Arts, Commerce & Science College
-
-Savitribai Phule Pune University
-
-Currently Pursuing – 6th Semester
-
----
-
-## 📚 Currently Learning
-
-- Java Programming
-- Python Development
-- Database Management
-- Problem Solving
-- Web Development
-
 ---
 
 ## 🤝 Connect With Me
