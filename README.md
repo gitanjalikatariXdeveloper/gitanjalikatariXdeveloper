@@ -55,8 +55,11 @@ Currently Pursuing – 6th Semester
   </a>
 </p>
 
-
-📧 Email: [katarigitanjali@gmail.com](mailto\:katarigitanjali@gmail.com)
+<p align="left">
+  <a href="mailto:katarigitanjali@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"/>
+  </a>
+</p>
 
 ---
 
