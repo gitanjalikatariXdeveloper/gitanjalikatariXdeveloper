@@ -17,39 +17,11 @@ I'm a passionate Computer Science student interested in software development, we
 
 ## 💻 Languages and Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,java,python,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,java,python,mysql,git,github,vscode)" />
-\</p>
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,mysql,git,github,vscode" />
+</p>
 
-## 🚀 My Projects
-
-### 1. Online Job Portal
-
-A web application that connects job seekers and recruiters through a common platform.
-
-**Features:**
-
-- Separate registration and login for job seekers and recruiters.
-- Job posting and job searching.
-- Job filtering and application management.
-- Database integration for managing job and user information.
-
-**Technologies:** HTML, CSS, JavaScript, Python Flask, SQL.
-
-### 2. Bookstore Management System
-
-A web application designed to simplify bookstore operations and book record management.
-
-**Features:**
-
-- Add, update and delete book records.
-- Search and manage book information.
-- SQL database integration.
-- Organized book record management.
-
-**Technologies:** HTML, CSS, SQL.
 
 ---
 
@@ -77,7 +49,12 @@ Currently Pursuing – 6th Semester
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/gitanjali-katari-21878339a/](https://www.linkedin.com/in/gitanjali-katari-21878339a/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40"/>   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/gitanjali-katari-21878339a/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  </a>
+</p>
+
 
 📧 Email: [katarigitanjali@gmail.com](mailto\:katarigitanjali@gmail.com)
 
